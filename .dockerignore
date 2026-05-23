@@ -17,7 +17,7 @@ node_modules
 
 # IDE files
 .idea
-.vscode
+.vscode 
 *.swp
 *.swo
 
